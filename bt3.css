@@ -1,0 +1,32 @@
+.walet{
+    background-color: #f4f4f9;
+    padding: 60px 80px;
+}
+
+.litter{
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 50px;
+}
+
+.button{
+    color: #1e90ff;
+    text-align: center;
+    
+}
+
+.litter {
+  text-align: center;
+}
+
+.service-list {
+  font-size: 18px;
+}
+
+.strike {
+  text-decoration: line-through;
+}
+
+.bold {
+  font-weight: bold;
+}

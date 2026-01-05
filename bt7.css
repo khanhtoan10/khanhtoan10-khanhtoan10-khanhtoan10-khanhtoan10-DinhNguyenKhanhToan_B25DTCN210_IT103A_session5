@@ -1,0 +1,25 @@
+.center{
+    text-align: center;
+    color: #1f5fff;
+    font-size: 25px;
+}
+
+.color{
+    background-color: #f4f4f9;
+    padding: 20px;
+}
+
+.font{
+    text-align: center;
+    color: #1f5fff;
+    font-size: 22px;
+}
+
+.img{
+    text-align: center;
+}
+
+.text{
+    text-align: center;
+    font-size: 22px;
+}
